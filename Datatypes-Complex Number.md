@@ -9,11 +9,11 @@ To write a Python program that reads two integers, creates a complex number usin
 3. Create a complex number `x` using the `complex(a, b)` function.
 4. Print the complex number `x`.
 5. Print the real part of `x` using `x.real`.
-6. Print the imaginary part of `x` using `x.imag`.<img width="245" height="206" alt="image" src="https://github.com/user-attachments/assets/e14b984e-93b2-4b78-91b1-bc18761c9284" />
-
+6. Print the imaginary part of `x` using `x.imag`.
 
 ## 💻 Program
 
+<img width="245" height="206" alt="image" src="https://github.com/user-attachments/assets/5e19232b-cd2d-4694-b665-f0875607cbed" />
 
 
 ## Output
